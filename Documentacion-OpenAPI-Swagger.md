@@ -1,5 +1,3 @@
-# Documentación OpenAPI / Swagger
-
 La documentación de la API se genera automáticamente a partir del propio código, usando `@nestjs/swagger`.
 
 ## Cómo acceder
