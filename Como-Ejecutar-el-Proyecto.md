@@ -1,5 +1,3 @@
-# Cómo Ejecutar el Proyecto
-
 ## Requisitos previos
 
 - **Node.js v18 o superior** (necesario por el uso de `fetch` nativo en la integración con Open Library)
