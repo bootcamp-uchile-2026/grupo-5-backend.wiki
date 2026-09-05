@@ -1,5 +1,3 @@
-# Arquitectura General de la API
-
 Cómo viaja una petición desde el cliente hasta la respuesta.
 
 ```mermaid
